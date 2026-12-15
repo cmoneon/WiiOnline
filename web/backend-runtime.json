@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "package": "dolphin-browser-runtime",
+  "coreId": "sha256:1c22fd3317d6b46b0bfe42e7c721f067ea53bd15d000e55cf7a3bf3c0aaed795",
+  "files": [
+    {
+      "path": "LICENSE",
+      "size": 17454,
+      "sha256": "c61d71705fb0603807a75a9f0f0558d4f7f6dde1e778983b03073ca2d8643d81"
+    },
+    {
+      "path": "cores/dolphin/dolphin-core-upstream.build.json",
+      "size": 10671,
+      "sha256": "8fe54f85f01fbb9aecc8351b96f17c8c11ade4d24312d6c6b84c7c2974ebfb17"
+    },
+    {
+      "path": "cores/dolphin/dolphin-core-upstream.js",
+      "size": 270438,
+      "sha256": "ac10fd394e1743b49fe7a9a00c106bb58a1826ed15f39d1750b265134c3ba29e"
+    },
+    {
+      "path": "cores/dolphin/dolphin-core-upstream.wasm",
+      "size": 13240224,
+      "sha256": "1c22fd3317d6b46b0bfe42e7c721f067ea53bd15d000e55cf7a3bf3c0aaed795"
+    },
+    {
+      "path": "provenance/dolphin-core-abi-v1.json",
+      "size": 18125,
+      "sha256": "1d80c9dfbfd0135fdaee3d8824b2538ea5b5f32d9904eabbfc2c27af898a513d"
+    },
+    {
+      "path": "provenance/dolphin-source.lock.json",
+      "size": 21221,
+      "sha256": "a01b244aaf86a79f4f2e24480db9f47e259a724c86c3e19bc3a790206ae1a8c2"
+    },
+    {
+      "path": "src/audio-pcm-producer.js",
+      "size": 5590,
+      "sha256": "d064ec45937ce3019055b75f1378b9b17d65b3b4b9e3ecac67461c7610587d8e"
+    },
+    {
+      "path": "src/audio-pcm-ring.js",
+      "size": 8094,
+      "sha256": "6b97ce2f67973ed0358df128bede4294df73ba49a9a856e7f9f4572b7bbc7549"
+    },
+    {
+      "path": "src/audio-worklet-processor.js",
+      "size": 867,
+      "sha256": "e1941de0996c07af7166e3431fe3d70ca1c2644b4f96bdf15c699e17aba03f33"
+    },
+    {
+      "path": "src/audio.js",
+      "size": 13428,
+      "sha256": "532d41f418435f0d1985420dccb61b364d25968983435ee3c6914790d3b3b7b4"
+    },
+    {
+      "path": "src/causal-telemetry.js",
+      "size": 70137,
+      "sha256": "5c2c04177fa028d11305cc84ca9697125c49abdd94459f8a39d72c36b0821b0d"
+    },
+    {
+      "path": "src/core-host.js",
+      "size": 70857,
+      "sha256": "c1eb0ed02c937b49c46581bfce54419c71c5f14b17fdddbbe292faf0aa9de8e4"
+    },
+    {
+      "path": "src/diagnostic-log-filter.js",
+      "size": 2007,
+      "sha256": "94a037c9daec6dcc2b4c15360874a781a70ff2965b3949ec53cd2ce12b95ea2e"
+    },
+    {
+      "path": "src/dol.js",
+      "size": 1416,
+      "sha256": "2105a1b815dcc9901ca8f47204c6c7a0dfade822b1ca1b4ac899f41fd2f0cccc"
+    },
+    {
+      "path": "src/dolphin-adapter.js",
+      "size": 5125,
+      "sha256": "fa3a3bb72492372e34d0651e73930be3cc97971abbe38cd2eccaa3d509765846"
+    },
+    {
+      "path": "src/dolphin-state-file.js",
+      "size": 1938,
+      "sha256": "452600fb103122ec9300600e607416f42eadec39363353fca8449f96b7805b95"
+    },
+    {
+      "path": "src/frame-reuse-telemetry.js",
+      "size": 1742,
+      "sha256": "8fa7b08110687bae5a372af3df9486a2c57b7be629f3e7dbf02d5119980c0530"
+    },
+    {
+      "path": "src/framebuffer-regression.js",
+      "size": 1899,
+      "sha256": "27582223e5084fd86ad1f47667d51a90f29c3d2e59d861902f8853f26bcffcf5"
+    },
+    {
+      "path": "src/game-compatibility.js",
+      "size": 1454,
+      "sha256": "3ee1c257c1996731763e0a56395bdf277a89de4686306f4781e015427ae0985d"
+    },
+    {
+      "path": "src/game-profiles.js",
+      "size": 6257,
+      "sha256": "339588daee8c2f33af5a813de747879ceff2ea0245c1cda855028042ee13de3e"
+    },
+    {
+      "path": "src/gpu-completion-telemetry.js",
+      "size": 4711,
+      "sha256": "9bb052efcfdf6652824c68d44f58ff00144b875b259693dc2d80b71219f4a494"
+    },
+    {
+      "path": "src/incremental-sha256.js",
+      "size": 8033,
+      "sha256": "3f7519759ce2d9277034c72d85fcb392b5b08d16cd1c0a748b671a5f056d9d45"
+    },
+    {
+      "path": "src/input-latency-telemetry.js",
+      "size": 6489,
+      "sha256": "b47a830aa53e18e6e7ca1c01c06b286472bd9feb2631b53f527e1c974bf9f477"
+    },
+    {
+      "path": "src/input-transport.js",
+      "size": 2867,
+      "sha256": "ec7c6d8d592f60b7cf55ccac67bd00a110d9e5d68dbd04ffe6df6a73576af4cf"
+    },
+    {
+      "path": "src/input-visual-marker.js",
+      "size": 19119,
+      "sha256": "cc63053f40d8fb2bf40a69644618ae6002d2bbfcfbebe7efdaad130537903ad3"
+    },
+    {
+      "path": "src/input.js",
+      "size": 10847,
+      "sha256": "12a3d80aebdf9f63a1348a6289b07cac7bb2a8ff950aa69ae81286aff0235ae2"
+    },
+    {
+      "path": "src/jit-cache-identity.js",
+      "size": 2531,
+      "sha256": "40fedc95b7bbba76cb764a07e822a7ad2519e0544a03bb847bb8430be7424363"
+    },
+    {
+      "path": "src/main-profiler.js",
+      "size": 17401,
+      "sha256": "3ce10702807569e4c882b130625220a5164773af842127a15f465d0e8e67d51f"
+    },
+    {
+      "path": "src/pages-bootstrap.js",
+      "size": 1295,
+      "sha256": "b0ec7a7ea30530b9a736bb3ef8fd5e32da07762628060fb3f542c190fc55692c"
+    },
+    {
+      "path": "src/prebuilt-jit-cache-format.js",
+      "size": 5913,
+      "sha256": "aeffe70efe7ee921d65d7aaeb86e6f16cf31950d4f1a8a365062cf5497284580"
+    },
+    {
+      "path": "src/presentation-pacing.js",
+      "size": 6513,
+      "sha256": "c8bc3b47284e33340a52a2c343bc128efd6a6289a7b386bfe56b19d8eba2ab86"
+    },
+    {
+      "path": "src/save-states.js",
+      "size": 3802,
+      "sha256": "c656eb264ffb5dbd69652848a81160473c58fcb0d2e8a96ba10b2bf5e6f1a6bf"
+    },
+    {
+      "path": "src/upstream-discio-worker.js",
+      "size": 667526,
+      "sha256": "2fb5438ff1c4172253ff29e7da700348f603e966403ca1ffdb88f7202f9eeb3a"
+    },
+    {
+      "path": "src/upstream-main-thread-adapter.js",
+      "size": 21038,
+      "sha256": "c5e538b706ac4ddf803eee532c983edab202d0aebffe84b02259a54e98304010"
+    },
+    {
+      "path": "src/upstream-worker-adapter.js",
+      "size": 46277,
+      "sha256": "08f1755ab82f4f7b0880d69816727ecee83fc4bf3319952eacf916ee88e91e8f"
+    },
+    {
+      "path": "src/upstream-worker-protocol.js",
+      "size": 5247,
+      "sha256": "d8468c3f12cacf11e376ee2cc0de9f056b7d7052323764c0e8415113be2b21fb"
+    },
+    {
+      "path": "src/video-backend.js",
+      "size": 981,
+      "sha256": "146a8eb40ad7cce4827ac1e51dc89ac3a9174bcd85c3950e26b530564251308d"
+    },
+    {
+      "path": "src/wasm/demo-core.js",
+      "size": 2521,
+      "sha256": "149dc653141c154407d3f4e34a6db8463a83775a433cde8defba5894604be358"
+    },
+    {
+      "path": "src/wgpu-consumer-reset-attestation.js",
+      "size": 3482,
+      "sha256": "886479abc12271080d827df5f26405a6af3049e75a2c7a467d4bd22e6e5ea174"
+    },
+    {
+      "path": "src/wgpu-device-lifecycle.js",
+      "size": 891,
+      "sha256": "42330a26f1f77b31d14bb9fd8c24d0393af82f251fa2af365afb0c605160465e"
+    },
+    {
+      "path": "src/wgpu-dirty-range-projection.js",
+      "size": 13177,
+      "sha256": "fd350060a78208b7602bee7e9d119a9fbf7aebac28652ec0194f9ee828c25ac4"
+    },
+    {
+      "path": "src/wgpu-fragment-depth.js",
+      "size": 1824,
+      "sha256": "4bd462f8233e231a4a3530e391cf7f7a942e78897c3acd85e42b2223a14e332e"
+    },
+    {
+      "path": "src/wgpu-frame-interpolator.js",
+      "size": 9694,
+      "sha256": "902d8f3059af49e3910b10be8cfc1e987b0bf754fdf308398dd6ea1d52dadb48"
+    },
+    {
+      "path": "src/wgpu-geometry-packet.js",
+      "size": 16397,
+      "sha256": "476cfda8101c85206482cda56e655b96a7acacc290d29eb18e852a659c7697bd"
+    },
+    {
+      "path": "src/wgpu-leaf-replay-executor.js",
+      "size": 10674,
+      "sha256": "e97808d33234d533275837f1003744a62a1e9b6bdee4344dd8b35117615f8bb5"
+    },
+    {
+      "path": "src/wgpu-legacy-semantic-decoder.js",
+      "size": 13107,
+      "sha256": "05b48b417aba120cd167437211f87bf8cd01f3ad9919cbed7b286451df716677"
+    },
+    {
+      "path": "src/wgpu-mapped-drain-coalescer.js",
+      "size": 10418,
+      "sha256": "bfc502f62d5e5dbdb086b57aa048fe4ca7ca99c246ac3fd66a63d234c59b30d3"
+    },
+    {
+      "path": "src/wgpu-mapped-staging-pool.js",
+      "size": 34153,
+      "sha256": "5dba670a09bb03c195028198b9d8bbeb933a4dacd07e2a8047b59069f760c178"
+    },
+    {
+      "path": "src/wgpu-ownership-command-correlator.js",
+      "size": 37015,
+      "sha256": "5cce73eafc7d39e0d637d5fded033e1eb752dbd03ec1e289d89a71aa99ab0af3"
+    },
+    {
+      "path": "src/wgpu-ownership-trace.js",
+      "size": 14765,
+      "sha256": "33e07bf0bfcc959f812bfdd0b5b8975eca1becaeda168207f0183dcd15522bb8"
+    },
+    {
+      "path": "src/wgpu-pass-package-projection.js",
+      "size": 12722,
+      "sha256": "daf6fc9d52671623237c4d28cbf743b2f920e7b3834c769054525d64a32533d8"
+    },
+    {
+      "path": "src/wgpu-pass-state-cache.js",
+      "size": 21341,
+      "sha256": "637631b9b21573d1afd6f014932572696730324c5c7c7bf103c28fee16073c1d"
+    },
+    {
+      "path": "src/wgpu-renderer-runtime.js",
+      "size": 14730,
+      "sha256": "ab3903fed1a00b84b8544c0ddab713e842545b70f5caf8cb038c90064bdab2c3"
+    },
+    {
+      "path": "src/wgpu-renderer-worker-control.js",
+      "size": 11630,
+      "sha256": "0a26c0ec5bb6fd546bc54410de497a174e2d7c913abbcb0b30e23d6d74ec6153"
+    },
+    {
+      "path": "src/wgpu-renderer-worker-probe.js",
+      "size": 6595,
+      "sha256": "2460d05a512e952393c999891dac9b75eaf3a7df98e0b2a969d4233439e5b396"
+    },
+    {
+      "path": "src/wgpu-replay-diagnostics.js",
+      "size": 40526,
+      "sha256": "ba2038c729a9bc7f93b4697dafcd0c40d5d7cb58ea69862e9d733507a0d82695"
+    },
+    {
+      "path": "src/wgpu-replay-quiescence.js",
+      "size": 3303,
+      "sha256": "c415d48eef790ec57660a60198cf27953d9b7f019f81184606e1fb535613780e"
+    },
+    {
+      "path": "src/wgpu-resource-generation-tracker.js",
+      "size": 27489,
+      "sha256": "5cf282b440d1a517ce59ca0a507efe4e1c777a9266197c97af7746175a616dec"
+    },
+    {
+      "path": "src/wgpu-ring-backpressure.js",
+      "size": 2332,
+      "sha256": "abcea47b37a4343f1b543617956d35f46238f5ceb5280ecd234e6cf14a59cdd1"
+    },
+    {
+      "path": "src/wgpu-sampler-state.js",
+      "size": 1602,
+      "sha256": "d9bc96312214488f1b5b3586df894496cd72a2bbe980d4d7029fbd16884e3a88"
+    },
+    {
+      "path": "src/wgpu-semantic-digest.js",
+      "size": 17038,
+      "sha256": "714ce5cec301c8cd930971fd0faa960badac842a65401170140a71804d01667e"
+    },
+    {
+      "path": "src/wgpu-semantic-parity-sink.js",
+      "size": 8383,
+      "sha256": "8311e7ec023c64a189dae2daa37e6acaabb85eb75a5880525fd541ab350163ef"
+    },
+    {
+      "path": "src/wgpu-semantic-runtime.js",
+      "size": 20117,
+      "sha256": "2ea4f23c83fb3839767908cbdef3e939f50d137befa8592b5f05648130f4cad5"
+    },
+    {
+      "path": "src/wgpu-semantic-v2-decoder.js",
+      "size": 21849,
+      "sha256": "eac492e237e342e3b613ee291c4040485c3a1756a9c6ace448526b11ea6bd8dc"
+    },
+    {
+      "path": "src/wgpu-sparse-ubo-copy-forward.js",
+      "size": 7737,
+      "sha256": "562892436474e40bb4257d73b6dbce0b0f9a5041ed23aa0ca80de5b9946f4b81"
+    },
+    {
+      "path": "src/wgpu-synthetic-diagnostics.js",
+      "size": 46699,
+      "sha256": "b05057ec272d9c34bb1e464565c7c434ba10b090c67569335e567080db151f0d"
+    },
+    {
+      "path": "src/wgpu-ubo-compute-codec.js",
+      "size": 13433,
+      "sha256": "6c33347aaf3c66274d340a2a242c175efb524b70bfb5f92446ea210da28109e8"
+    },
+    {
+      "path": "src/wgpu-ubo-compute-projection.js",
+      "size": 15976,
+      "sha256": "0e350dc6ed9f8a11d04bd021d66a4ebd40370783be4577dd181065f099f417dd"
+    },
+    {
+      "path": "src/wgpu-ubo-compute-reconstruction.js",
+      "size": 23387,
+      "sha256": "6aff836485fa8185a7d7af01f872fdd0bc7bf93838999481c2b4f96cece3314d"
+    },
+    {
+      "path": "src/wgpu-ubo-packet.js",
+      "size": 2593,
+      "sha256": "8fb4968f8fde8219a4a314b932e2d3c1eed5ce30e07079732dd2ff2f2d2e782e"
+    },
+    {
+      "path": "src/wgpu-upload-attribution.js",
+      "size": 16951,
+      "sha256": "1ce2175e36e0641f135b9a1cff0e65a6710384285da4f3cf43328909b8274b2e"
+    },
+    {
+      "path": "src/wgpu-upload-probe-executor.js",
+      "size": 28988,
+      "sha256": "046038e98eb1758fda503899c883eddad8dd7bb2def512a2b6df388e1035100c"
+    },
+    {
+      "path": "src/wgpu-upload-run-projection.js",
+      "size": 12098,
+      "sha256": "75db7232c8d37b4fffd74e39aa20e7eb4f5671383bae891cf0931ff797a2cddd"
+    },
+    {
+      "path": "src/wgpu-upload-watermark.js",
+      "size": 2900,
+      "sha256": "4746976b8d43b7d74a288c93e6a5bcbe2ec804d9d8ba3d5aa45b522bbd0ab2fb"
+    },
+    {
+      "path": "src/wgpu-visual-cadence.js",
+      "size": 3664,
+      "sha256": "5b03b893551df7059d8bbb029596dc41ae74187c9f0be2b370fb03006838af6a"
+    }
+  ]
+}

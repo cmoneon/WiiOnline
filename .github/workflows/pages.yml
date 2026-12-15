@@ -1,0 +1,49 @@
+name: Deploy Beta to GitHub Pages
+# web/ is committed static output built from app/ + the verified Dolphin WASM runtime.
+# This workflow validates the package contract and unit tests, then publishes web/.
+on:
+  push:
+    branches: [main]
+    paths: [app/**, web/**, tests/**, tools/**, package.json, .github/workflows/pages.yml]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify WASM core, package manifests, and unit tests
+        run: node tests/artifacts.mjs && node --test tests/*.test.mjs
+
+  deploy:
+    needs: verify
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+      - uses: actions/deploy-pages@v4
+        id: deployment

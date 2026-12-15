@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "coreId": "sha256:1c22fd3317d6b46b0bfe42e7c721f067ea53bd15d000e55cf7a3bf3c0aaed795",
+  "files": [
+    {
+      "path": "app-icon.svg",
+      "size": 539,
+      "sha256": "052a28ee22cd4e9ff1cc04851e6d6aef2fd8db54e31ec58a0f029a034ba33717"
+    },
+    {
+      "path": "coi-serviceworker.js",
+      "size": 1916,
+      "sha256": "9679bec61ac65da834d766e4a368a0782bfcc69e8e62a662aa0acbb0c9ed014d"
+    },
+    {
+      "path": "icon.png",
+      "size": 953172,
+      "sha256": "b2661c27ee173ffaaf404d99e2868fd397561967a48ea38ee08b0cefe298dc8b"
+    },
+    {
+      "path": "index.html",
+      "size": 25113,
+      "sha256": "34d4afd4640adf152a6bc80ad0d2d56cf16a2bd7ca7d487576c0790e4216991f"
+    },
+    {
+      "path": "progress/mario-galaxy-2.json",
+      "size": 2341,
+      "sha256": "2717647b0d2d9ceee8fd6094d4b09665a392f4f12a4d2e46a896b7091a8c11ee"
+    },
+    {
+      "path": "src/app.js",
+      "size": 72276,
+      "sha256": "8aea1134a8b2fd27b98c263265c3195e1ad6f9891fc77a78751fad8149cb302c"
+    },
+    {
+      "path": "src/azahar-theme.css",
+      "size": 33925,
+      "sha256": "7dfcafac0bc35467d3986ac8adf461d5a772bf6235b04f75e1e6f4a0da7972c3"
+    },
+    {
+      "path": "src/boot-progress.js",
+      "size": 5920,
+      "sha256": "96f6e1548724cdb728514821ef78ea467277e100d009fd394686e6d4e3a2b192"
+    },
+    {
+      "path": "src/bootstrap.js",
+      "size": 718,
+      "sha256": "b577e3a5fa3a34a8a89ebce85339159abc8fc7638b25dd43fc06dc9dfe77a30e"
+    },
+    {
+      "path": "src/button-source.js",
+      "size": 1133,
+      "sha256": "f2b5033645e49e2aee3a719277eb7771b0a29002b3bb5833cf404e28e3834ccb"
+    },
+    {
+      "path": "src/mobile-controls.js",
+      "size": 6209,
+      "sha256": "1fcd1e0ec7cbf0f783c52b812b37a964c215b9c370e494e6be7b2777ee014b7e"
+    },
+    {
+      "path": "src/preferences.js",
+      "size": 2401,
+      "sha256": "62c48442df05beeca9693dfc5b6afc4ee2369f1c85f693c1766def847f0ab541"
+    },
+    {
+      "path": "src/save-state-panel.js",
+      "size": 8899,
+      "sha256": "138664e4c206928dd3be5cf418c65b4a1977ce220bdc8c4f3b8134fb6d4cdfd2"
+    },
+    {
+      "path": "src/settings.js",
+      "size": 9704,
+      "sha256": "655c9a6cf060473a2ac0f671fb497da24621982b0c1bd2886f9fc6c16a040b55"
+    },
+    {
+      "path": "src/styles.css",
+      "size": 29550,
+      "sha256": "94d7ccd469d5af7787d878d9edcfb24fa99a7a55a82a18e08cc4a752f18bc5da"
+    },
+    {
+      "path": "sys/GC/dsp_coef.bin",
+      "size": 4096,
+      "sha256": "d7741279c2e8ec5c5fb318f8fbdd6de6bf583520d288e836a5383233a4238179"
+    },
+    {
+      "path": "sys/GC/dsp_rom.bin",
+      "size": 8192,
+      "sha256": "4ea1fea6c649bcf9f627007bc9403d5437896c681d3e089b083263a7646cd3ae"
+    },
+    {
+      "path": "sys/GC/font-licenses.txt",
+      "size": 11656,
+      "sha256": "5cf813ce581cbd1e8dc7d024f7190754842900d66300488bca6f1531fc1be86e"
+    },
+    {
+      "path": "sys/GC/font_japanese.bin",
+      "size": 259626,
+      "sha256": "38f9f59d505bc4e2d86b0196706195f33ad72b7fe9d029cf263072cde19d044f"
+    },
+    {
+      "path": "sys/GC/font_western.bin",
+      "size": 6478,
+      "sha256": "4ad991be2b0aa305f09b90a79fc50f57833b30b008890b5ef1336cc3d9d0bae0"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/mbox/Readme.txt",
+      "size": 103,
+      "sha256": "e5a888912968050c6c1d46d1c364c324684e1d15aaa62cfe36cf7fce2c687b21"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/mbox/wc24recv.ctl",
+      "size": 32768,
+      "sha256": "efa39268e7071941e4fe429d49c86d73bee952df95d91d7909c478dd1bc9050a"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/mbox/wc24recv.mbx",
+      "size": 48,
+      "sha256": "dd2ad8c9fb38884523459963bfaec5d5aeaa5fd20efcdc209764d461e690e435"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/mbox/wc24send.ctl",
+      "size": 16384,
+      "sha256": "430c3795f1a0aeb198bf626a4a2ff6d123321d453807dd7b904dc3b74db35d13"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/mbox/wc24send.mbx",
+      "size": 48,
+      "sha256": "c248dc031ce09f7be1e55956b6f173e79d6a47d913c22a16593c4687325692b7"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/misc.bin",
+      "size": 1024,
+      "sha256": "13dd5b6b2682defd3b23afd8e2983d00edc25bd4dc28a8389380dee0ec45a4a5"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/nwc24dl.bin",
+      "size": 63488,
+      "sha256": "057b6f840c19b41ce080318bc7e717e2b910965ce72ab781a7e319017636c38e"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/nwc24fl.bin",
+      "size": 32864,
+      "sha256": "ed94af416c47ed3bc2c944ebcd1d734b8935d9697feb0f7039d8fea3ec514c18"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/nwc24fls.bin",
+      "size": 12800,
+      "sha256": "c3a4a5649d6ed2322a0de98d2258b96a6a1d3c0179854fd21e9835d529736822"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/nwc24msg.cbk",
+      "size": 1024,
+      "sha256": "7afebf33eeb0035397cc74e15e892e700cd2903641d26562f5d46cfbb6171109"
+    },
+    {
+      "path": "sys/Wii/shared2/wc24/nwc24msg.cfg",
+      "size": 1024,
+      "sha256": "7afebf33eeb0035397cc74e15e892e700cd2903641d26562f5d46cfbb6171109"
+    }
+  ]
+}
