@@ -6338,8 +6338,18 @@ const DOLPHIN_JIT_IDB_VERSION = 3;
 // survive and pre-warm subsequent runs (no re-burst). Entries are
 // small per-block WebAssembly.Modules (raw bytes live in IDB, not
 // the Map) so 6× is a modest memory delta on a 1.36 GB-game tab.
+const DEVICE_CORES = Number(globalThis.navigator?.hardwareConcurrency) || 4;
 const DEVICE_MEM_GB = Number(globalThis.navigator?.deviceMemory) || 8;
-const DOLPHIN_JIT_CACHE_MAX = DEVICE_MEM_GB <= 8 ? 16384 : 24576; // RAM-friendly cap on in-memory compiled WASM modules
+// Note: Chromium caps navigator.deviceMemory at 8 GB even on 16-64 GB systems.
+// Scale the in-memory WASM JIT block cache using core count + memory so older
+// 4-core / 8 GB Macs stay lean while full Wii games (35k+ blocks like NFS HP)
+// do not hit a premature 16k/24k cache ceiling on larger machines.
+const DOLPHIN_JIT_CACHE_MAX =
+  DEVICE_MEM_GB < 8 || DEVICE_CORES <= 4
+    ? 16384
+    : DEVICE_CORES >= 8
+      ? 49152
+      : 32768;
 // §28bw / §28cg / §28cv / §28cw revert: probe-validated PTHREAD_POOL_SIZE=8
 // + 16k cache config FAILED in real Chrome — audio drops 18u/16d despite
 // 0u/0d in headless probe. Reverted PTHREAD_POOL_SIZE to 16; reverted cache

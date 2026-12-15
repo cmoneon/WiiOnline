@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.wasm binary
+*.bin binary
+*.png binary
+*.ico binary
+*.ctl binary
+*.mbx binary
+*.cbk binary
+*.cfg binary
+*.bat text eol=crlf

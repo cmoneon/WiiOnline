@@ -11,7 +11,7 @@
     {
       "path": "cores/dolphin/dolphin-core-upstream.build.json",
       "size": 10671,
-      "sha256": "8fe54f85f01fbb9aecc8351b96f17c8c11ade4d24312d6c6b84c7c2974ebfb17"
+      "sha256": "9c005894e15acb1ebc2b1982cd913e9050adda15b5f8e26027f8745a2ed6a552"
     },
     {
       "path": "cores/dolphin/dolphin-core-upstream.js",
@@ -165,8 +165,8 @@
     },
     {
       "path": "src/upstream-discio-worker.js",
-      "size": 667526,
-      "sha256": "2fb5438ff1c4172253ff29e7da700348f603e966403ca1ffdb88f7202f9eeb3a"
+      "size": 667934,
+      "sha256": "339c5829851170e2b312c9b33c667fec5ca610382f180c70ef63284463b4cefa"
     },
     {
       "path": "src/upstream-main-thread-adapter.js",
